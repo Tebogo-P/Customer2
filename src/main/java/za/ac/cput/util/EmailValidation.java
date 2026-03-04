@@ -19,5 +19,10 @@ public class EmailValidation {
         }
     }
 
+    public static void requireNotOver3Characters(int value, String fieldName) {
+        if (value > 3) {
+            throw new IllegalArgumentException(fieldName + " is over 3 characters");
+        }
+    }
 
 }

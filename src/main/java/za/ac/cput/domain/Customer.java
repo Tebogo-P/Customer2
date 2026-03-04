@@ -11,6 +11,10 @@ public class Customer {
         this.age = builder.age;
     }
 
+    public String getEmail() {
+        return email;
+    }
+
     public static class Builder{
         private String Name;
         private String email;

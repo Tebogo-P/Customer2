@@ -11,6 +11,9 @@ public class CustomerFactory {
         EmailValidation.requireNotNullOrEmpty(email, "Email");
         EmailValidation.requireNotNegative(age, "Age");
 
+        if(name.length() > 25) throw new IllegalArgumentException("Name is over 25 characters");
+        if(email.length() > 25) throw new IllegalArgumentException("Email is over 25 characters");
+
         EmailValidator.validate(email);
 
         return new Customer.Builder()
